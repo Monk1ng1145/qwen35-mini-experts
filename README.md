@@ -1,12 +1,14 @@
-# Qwen3.5 Mini Experts — a tiny math/code specialist + router reproduction
+# Qwen3.5 Mini Experts — a tiny math/code specialist + router reproduction, and a template confound
 
-An independent, small-scale experiment by a high-school student: **can we post-train several small Qwen3.5 models into subject specialists and add a router that sends math / code / mixed / fallback requests to the right place?**
+An independent, small-scale experiment led by a high-school student: **can we post-train several small Qwen3.5 models into subject specialists and add a router that sends math / code / mixed / fallback requests to the right place?**
+
+Two findings are reported: (1) under a fixed open-thinking prompt and 1536-token budget, full-parameter math SFT raises GSM8K from 3/40 (7.5%) to 25/40 (62.5%); (2) a follow-up shows most of that gap is a **thinking-template / stopping-budget confound** — the base model already scores 13/20 (65%) when thinking is disabled via the template. The second finding is the more useful lesson for anyone evaluating tiny reasoning models.
 
 This repository contains the training/evaluation scripts, logs, and evaluation outputs. Model weights are not committed to Git (they total ~7.7 GB); see [Weights](#weights).
 
 ## AI assistance disclosure
 
-This project was initiated and directed by a high-school student. An AI coding assistant (DeepSeek Harness, powered by DeepSeek models) was used extensively throughout: searching for datasets and related work, writing and debugging the training/evaluation/router scripts, operating the rented GPU, running analyses, and drafting this README and the technical report. The student set the research direction, chose the models/data/experiments, reviewed the outputs, and made the final decisions. We disclose this explicitly so readers can weigh the work accordingly.
+This project was initiated, scoped, and led by a high-school student. The student chose the architecture (specialist models + router + knowledge-base plan), set the budget and hardware constraints, selected the base models and datasets, decided which experiments were worth running, and made the final calls on every result reported here. An AI coding assistant (DeepSeek Harness, powered by DeepSeek models) acted as a research and engineering assistant: surveying datasets and related work, implementing and debugging code, operating the rented GPU, running the analyses, and drafting documentation. We disclose this so readers can weigh the work accurately.
 
 ## What was built
 
@@ -43,7 +45,7 @@ Evaluation: same 60 items (40 GSM8K test + 20 held-out AoPS/MSE dev), greedy, `m
 - The **base model with a non-thinking template** (`<think>\n\n</think>\n\n` pre-filled) scored **13/20 = 65%** (boxed 19/20, ~525 tokens), vs. **12/20 = 60%** for the SFT model on the same 20 items.
 - Local Q4 base at budget 1536 scored 2/20, identical to BF16 base on the pod for those 20 items, so the quantization does not explain the gap.
 
-**Conclusion:** under a fixed thinking-format + 1536-token budget, SFT teaches the model to stop over-thinking, follow the format, and finish with a boxed answer — raising 7.5% → 62.5%. But the base model already reaches a comparable score when thinking is disabled via the template. The improvement is mostly **format / thinking-mode / budget alignment**, not demonstrated new mathematical reasoning. Harder out-of-distribution evaluation and RLVR remain future work.
+**Conclusion:** under a fixed thinking-format + 1536-token budget, SFT teaches the model to stop over-thinking, follow the format, and finish with a boxed answer — raising 7.5% → 62.5%. But the base model already reaches a comparable score when thinking is disabled via the template. The improvement is best described as **format / thinking-mode / budget alignment**; a claim of new mathematical reasoning is not supported by this round. Identifying this confound is itself a useful outcome: it shows how large a template choice alone can be in tiny-model evaluations, and it motivates harder out-of-distribution tests and RLVR next.
 
 ### 2. Code expert (Qwen3.5-0.8B, full-parameter SFT)
 

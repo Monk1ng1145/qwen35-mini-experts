@@ -2,7 +2,7 @@
 
 ## 0. AI assistance disclosure
 
-This project was initiated and directed by a high-school student. An AI coding assistant (DeepSeek Harness, powered by DeepSeek models) was used extensively for dataset/related-work search, writing and debugging code, operating the rented GPU, executing experiments, analyzing outputs, and drafting documentation/reports. The student set the direction, selected models and datasets, and made final decisions. All reported numbers come from actual run logs/JSON in this repository; readers should take the AI involvement into account when judging the work.
+This project was initiated, scoped, and led by a high-school student. The student chose the architecture, budget/hardware constraints, base models and datasets, which experiments to run, and made the final calls on all results. An AI coding assistant (DeepSeek Harness, powered by DeepSeek models) acted as a research and engineering assistant: surveying datasets/related work, writing and debugging code, operating the rented GPU, executing experiments, analyzing outputs, and drafting documentation/reports. All reported numbers come from actual run logs/JSON in this repository; readers should take the AI involvement into account when judging the work.
 
 ## 1. Goal
 

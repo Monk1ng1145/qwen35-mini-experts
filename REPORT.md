@@ -79,6 +79,26 @@ Prompt/thinking-mode comparison at budget 2048 on the same 20 questions:
 
 For reference, the SFT model on those same first 20 GSM8K questions scored **12/20 = 60%**.
 
+**BF16 confirmation on the rented 4090 (added after peer-style self-check).** On the same first 20 GSM8K items, with a batch-2 greedy generation under the pod's BF16 weights:
+
+| Condition (budget 1536) | Base BF16 | Math-SFT BF16 |
+|---|---:|---:|
+| Open thinking (+ step-by-step prompt) | 2/20 = 10% | 12/20 = 60% |
+| Non-thinking template (empty closed `<think>` block) | **11/20 = 55%** | **11/20 = 55%** |
+
+Under non-thinking mode the two models are exactly tied on this subset. The local Q4 numbers (13/20 base vs 12/20 SFT) and pod BF16 numbers (11/20 vs 11/20) agree on the qualitative conclusion; quantization shifts the absolute score by a few points. The planned 4096-token open-thinking continuation was stopped early for cost/time: the base model is already known from the local sweep to keep looping at 4096–8192, and it was not expected to change the conclusion.
+
+**Speed / efficiency.** The practical, reproducible benefit of SFT is shorter and faster responses:
+
+| Pod BF16, RTX 4090, batch 2 | Base | Math-SFT |
+|---|---:|---:|
+| Non-thinking, first 20 GSM8K, budget 1536 — wall time | 274 s (13.7 s/item) | **142 s (7.1 s/item, ~1.9× faster)** |
+| Non-thinking accuracy on the same 20 items | 11/20 = 55% | 11/20 = 55% |
+| Open-thinking + 1536, 60-item eval — wall time | 1,555 s (25.9 s/item) | **1,128 s (18.8 s/item, ~1.4× faster)** |
+| Open-thinking, mean generated chars on GSM8K | 4,840 | **2,069** |
+
+The speed gain comes from stopping the self-checking loop and emitting much shorter answers. Under non-thinking mode accuracy is unchanged while latency nearly halves; under the fixed open-thinking budget the model finishes far more items correctly and also runs faster.
+
 **Interpretation.** Under the fixed open-thinking prompt and 1536-token limit, SFT turns 7.5% into 62.5% — a real, reproducible improvement in *task completion under that interface*. But the base model already reaches ~65% when the chat template is switched to non-thinking mode. Therefore the big delta is largely **format / thinking-mode / stopping-behaviour alignment**, not evidence that SFT instilled new mathematical reasoning. Any honest write-up should state both numbers.
 
 ### 3.3 Router test (50 handcrafted cases)

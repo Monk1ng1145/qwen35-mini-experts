@@ -39,13 +39,9 @@ Evaluation: same 60 items (40 GSM8K test + 20 held-out AoPS/MSE dev), greedy, `m
 | dev 20 strict `\boxed{}` string match | 0/20 | 0/20 |
 | dev `\boxed{}` rate | 0% | 35% (7/20) |
 
-**Important caveat — this is not evidence of a reasoning leap.** The base model was being cut off inside a long self-checking loop. In a local follow-up (Qwen3.5-0.8B Q4_K_M via Ollama, same first 20 GSM8K questions):
+**Speed / efficiency (the reproducible practical gain):** under the non-thinking template on the same first 20 GSM8K items (pod BF16, RTX 4090, batch 2, budget 1536), base and SFT tie on accuracy (**11/20 = 55%** each), but SFT is about **1.9× faster**: 142 s vs 274 s total (7.1 vs 13.7 s/item). Under open-thinking + 1536 on the 60-item eval, SFT is about **1.4× faster** (1,128 s vs 1,555 s; 18.8 vs 25.9 s/item) and its GSM8K outputs are much shorter (mean 2,069 vs 4,840 generated chars). SFT mainly learns to stop and answer instead of looping.
 
-- Varying `num_predict` from 512 → 8192 with the open thinking prompt gave only 0/20, 0/20, 2/20, 1/20, 1/20 (and 1/7 at 8192, stopped early). Extra token budget alone does not fix the loop.
-- The **base model with a non-thinking template** (`<think>\n\n</think>\n\n` pre-filled) scored **13/20 = 65%** (boxed 19/20, ~525 tokens), vs. **12/20 = 60%** for the SFT model on the same 20 items.
-- Local Q4 base at budget 1536 scored 2/20, identical to BF16 base on the pod for those 20 items, so the quantization does not explain the gap.
-
-**Conclusion:** under a fixed thinking-format + 1536-token budget, SFT teaches the model to stop over-thinking, follow the format, and finish with a boxed answer — raising 7.5% → 62.5%. But the base model already reaches a comparable score when thinking is disabled via the template. The improvement is best described as **format / thinking-mode / budget alignment**; a claim of new mathematical reasoning is not supported by this round. Identifying this confound is itself a useful outcome: it shows how large a template choice alone can be in tiny-model evaluations, and it motivates harder out-of-distribution tests and RLVR next.
+**Fair-comparison note (short).** The base's 7.5% is partly a template/stopping-budget artefact: it hits the 1536-token cap inside a self-checking loop. With the non-thinking template on the same first 20 items, base and SFT tie — BF16 pod 11/20 vs 11/20; local Q4 GGUF base 13/20 vs 12/20 SFT (boxed 19/20). Extra token budget alone does not fix the base loop (local Q4 sweep 512→8192; details in REPORT.md §3.2). So the right claim is: **under a fixed thinking interface, SFT clearly improves completion, format and speed; it does not by itself demonstrate reasoning gains beyond the template effect.**
 
 ### 2. Code expert (Qwen3.5-0.8B, full-parameter SFT)
 

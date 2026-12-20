@@ -58,6 +58,13 @@ Task: read a user query and return strict JSON: `{"route": "math"|"code"|"mixed"
 - **Test result: schema-valid 50/50, route accuracy 50/50, task-expert-order accuracy 50/50 (all four categories 100%).**
 - Caveat: the test set is authored/templated in the same style and schema as training, so 100% shows the router learned the intended protocol, not open-world generalization. Only the routing plan was tested — actual end-to-end expert invocation is not wired yet.
 
+### 4. RLVR pilot (full-parameter, under-trained — no conclusion yet)
+
+- Starting from the math-SFT model, frozen vision tower, **752,393,024 language parameters fully updated (no LoRA)**; open-thinking template; group-relative reward = exact numeric answer (1.0) + 0.1 if `\boxed{}` present; 4 rollouts per prompt.
+- Data: 80 random GSM8K-train prompts (320 rollouts); 1,914.7 s (~32 min) on the same 4090; training rollout accuracy 189/320 = 59.1%, no upward trend (quarters: 60.0% / 57.5% / 55.0% / 63.7%).
+- Why it is not a real RLVR test: 28 prompts had all 4 rollouts correct and 16 had all 4 wrong (zero group advantage); only **46 prompts** produced gradient signal → roughly **23 optimizer updates** at lr 5e-6. The post-RLVR eval on the same 20 GSM8K items was 11/20 (55%) vs SFT's 12/20 (60%) — one question, within noise. This is an under-trained pilot, not evidence that RLVR does or does not work.
+- Code/logs: `pod_work/rlvr_pilot/` locally; weight file is not in Git (SHA-256 listed in [Weights](#weights)).
+
 ## Repository layout
 
 ```
@@ -92,6 +99,7 @@ Weights are kept locally / off Git because of size. SHA-256 of the saved `model.
 | `qwen35_08b_math_sft_ep1/final` | 1,706,030,528 | `47dcfcd8ca5fe42946dcf81ae0709958727b564816fb535a4b72b489b0350297` |
 | `qwen35_08b_code_sft_ep1/final` | 1,706,030,528 | `e6418f3f142b1e0d2d7649afb5cc067c05e22dc0d4b77a954d59a8976eb80e7f` |
 | `qwen35_2b_router_sft/final` | 4,426,558,864 | `86d6a9a0dd108de5d5b37ca29586867149dddf9791c318d3e3be828ccc40763a` |
+| `rlvr_pilot/final` (full-parameter RLVR pilot) | 1,706,030,528 | `50235aca2781b50d6f7ce26d0845d196a27023537e42972f00dc424fc249aca8` |
 
 ## Data & licenses
 

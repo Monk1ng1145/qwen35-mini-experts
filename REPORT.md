@@ -112,6 +112,15 @@ The speed gain comes from stopping the self-checking loop and emitting much shor
 
 All 50 outputs parsed as JSON and matched the expected route and ordered experts (`mixed` = math then code). The test set is in-distribution and authored for this project, and training loss fell to ~1e-5, so this demonstrates protocol learning, not open-world robustness. We also did **not** yet connect the router to the experts for a live end-to-end demo.
 
+### 3.4 Full-parameter RLVR pilot (under-trained, 2026-12-20 late)
+
+To test whether verifiable-reward RL adds anything beyond the SFT model, we ran a small full-parameter RLOO/GRPO-style pilot starting from the math-SFT weights:
+
+- **Setup:** vision tower frozen; all 752,393,024 language parameters trainable (no LoRA); no reference model — the group mean reward is the baseline; open-thinking template; temperature 0.8, top-p 0.95; `max_new_tokens=1024`; reward = 1.0 if numeric answer matches + 0.1 if `\boxed{}` present; group size 4; lr 5e-6, AdamW; 80 random GSM8K-train prompts (seed 42), 1,914.7 s (~32 min) on the 4090.
+- **Training signal:** 189/320 rollouts correct (59.1%), boxed rate 83.1%; by 20-prompt quarters accuracy was 60.0% / 57.5% / 55.0% / 63.7% (no trend). Of 80 prompts, 28 had all four rollouts correct and 16 had all four wrong, giving zero group advantage; only 46 prompts contributed gradients, which with accumulation over 2 prompts is roughly **23 optimizer updates**.
+- **Evaluation:** same first 20 GSM8K test items, open-thinking, greedy, budget 1536: RLVR model **11/20 = 55%** vs math-SFT **12/20 = 60%** (difference = one question, within noise). Boxed rate 90%.
+- **Conclusion:** this pilot is too small/under-trained to test RLVR as a method. It shows only that 80 prompts and ~23 updates on an already-55% model do not move GSM8K. A meaningful test needs prompts where the model sometimes succeeds (mixed-reward groups), larger group sizes, hundreds of optimizer updates, and ideally a KL/reference term and harder OOD evaluation. Logs: `pod_work/rlvr_pilot/rlvr_log.json`, `eval_rlvr.json`.
+
 ## 4. Costs and time
 
 Single RTX 4090 24 GB instance at approximately ¥2.17/h plus ~¥1.50 for the earlier pod; GPU jobs (math train/eval, code train, router train/eval) total about 3.1 h, plus setup/download time. Total rental cost for the final round was roughly ¥10 or less.

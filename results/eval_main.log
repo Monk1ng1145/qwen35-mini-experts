@@ -1,0 +1,68 @@
+=== loading base: /root/models/Qwen3.5-0.8B
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights:  93%|█████████▎| 438/473 [00:00<00:00, 4341.61it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 4383.27it/s]
+base 2/60 elapsed=52s last_box=None
+base 4/60 elapsed=103s last_box=None
+base 6/60 elapsed=153s last_box=None
+base 8/60 elapsed=205s last_box=None
+base 10/60 elapsed=256s last_box=None
+base 12/60 elapsed=308s last_box=None
+base 14/60 elapsed=360s last_box=''
+base 16/60 elapsed=411s last_box=None
+base 18/60 elapsed=465s last_box=None
+base 20/60 elapsed=517s last_box=None
+base 22/60 elapsed=568s last_box=None
+base 24/60 elapsed=618s last_box=None
+base 26/60 elapsed=669s last_box=None
+base 28/60 elapsed=720s last_box=None
+base 30/60 elapsed=779s last_box='3'
+base 32/60 elapsed=831s last_box=''
+base 34/60 elapsed=882s last_box=''
+base 36/60 elapsed=933s last_box=''
+base 38/60 elapsed=984s last_box=''
+base 40/60 elapsed=1035s last_box=None
+base 42/60 elapsed=1086s last_box=None
+base 44/60 elapsed=1137s last_box=None
+base 46/60 elapsed=1188s last_box=''
+base 48/60 elapsed=1240s last_box=None
+base 50/60 elapsed=1298s last_box=None
+base 52/60 elapsed=1351s last_box=None
+base 54/60 elapsed=1402s last_box=''
+base 56/60 elapsed=1453s last_box=None
+base 58/60 elapsed=1504s last_box=None
+base 60/60 elapsed=1555s last_box=None
+BASE {'dev': {'n': 20, 'acc': 0.0, 'boxed_rate': 0.0}, 'gsm8k': {'n': 40, 'acc': 0.075, 'boxed_rate': 0.075}, 'dev_AoPS': {'n': 10, 'acc': 0.0}, 'dev_Math StackExchange': {'n': 10, 'acc': 0.0}}
+=== loading sft: /root/outputs/qwen35_08b_math_sft_ep1/final
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 4898.94it/s]
+sft 2/60 elapsed=51s last_box=None
+sft 4/60 elapsed=102s last_box=None
+sft 6/60 elapsed=153s last_box=''
+sft 8/60 elapsed=204s last_box='\\arcsin(\\sin(x)) = \\begin{cases}\nx, & x \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right] \\\\\nx - 2\\pi k, & x \\notin \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right],\\ k \\in \\mathbb{Z}\n\\end{cases}'
+sft 10/60 elapsed=255s last_box=None
+sft 12/60 elapsed=306s last_box=None
+sft 14/60 elapsed=357s last_box=None
+sft 16/60 elapsed=414s last_box='x = 12 + 96k \\quad \\text{for some integer } k'
+sft 18/60 elapsed=466s last_box='(A^c \\cup (A \\setminus B))^c'
+sft 20/60 elapsed=518s last_box='a = \\frac{y - bx - c}{x^2} \\quad \\text{for } x \\neq 0'
+sft 22/60 elapsed=532s last_box='11050'
+sft 24/60 elapsed=567s last_box='576'
+sft 26/60 elapsed=618s last_box='210'
+sft 28/60 elapsed=638s last_box='83'
+sft 30/60 elapsed=689s last_box='3'
+sft 32/60 elapsed=698s last_box='180'
+sft 34/60 elapsed=734s last_box='36'
+sft 36/60 elapsed=785s last_box='2'
+sft 38/60 elapsed=807s last_box='16 \\text{ hours}'
+sft 40/60 elapsed=859s last_box='14'
+sft 42/60 elapsed=869s last_box='28'
+sft 44/60 elapsed=890s last_box='60'
+sft 46/60 elapsed=910s last_box='21'
+sft 48/60 elapsed=923s last_box='49'
+sft 50/60 elapsed=974s last_box=None
+sft 52/60 elapsed=992s last_box='10'
+sft 54/60 elapsed=1043s last_box='60000'
+sft 56/60 elapsed=1057s last_box='40'
+sft 58/60 elapsed=1077s last_box='6000'
+sft 60/60 elapsed=1128s last_box='22'
+SFT {'dev': {'n': 20, 'acc': 0.0, 'boxed_rate': 0.35}, 'gsm8k': {'n': 40, 'acc': 0.625, 'boxed_rate': 0.85}, 'dev_AoPS': {'n': 10, 'acc': 0.0}, 'dev_Math StackExchange': {'n': 10, 'acc': 0.0}}
+WROTE /root/eval_main.json

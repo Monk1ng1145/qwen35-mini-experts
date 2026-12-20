@@ -1,0 +1,18 @@
+ARGS {'model': '/root/outputs/qwen35_2b_router_sft/final', 'test': '/root/data/router_test50.jsonl', 'out': '/root/router_eval_results.json', 'batch': 4, 'max_new': 192}
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/617 [00:00<?, ?it/s]Loading weights: 100%|██████████| 617/617 [00:00<00:00, 12213.06it/s]
+4/50 elapsed=2.7s
+8/50 elapsed=4.3s
+12/50 elapsed=6.0s
+16/50 elapsed=7.6s
+20/50 elapsed=9.3s
+24/50 elapsed=10.8s
+28/50 elapsed=12.3s
+32/50 elapsed=13.7s
+36/50 elapsed=15.9s
+40/50 elapsed=18.1s
+44/50 elapsed=20.3s
+48/50 elapsed=22.4s
+50/50 elapsed=23.3s
+SUMMARY {"n": 50, "schema_ok": 50, "route_acc": 1.0, "task_acc": 1.0, "by_route": {"math": {"n": 20, "route_acc": 1.0, "task_acc": 1.0}, "code": {"n": 15, "route_acc": 1.0, "task_acc": 1.0}, "mixed": {"n": 10, "route_acc": 1.0, "task_acc": 1.0}, "fallback": {"n": 5, "route_acc": 1.0, "task_acc": 1.0}}}
+WROTE /root/router_eval_results.json

@@ -1,0 +1,1347 @@
+{
+ "summary": {
+  "n": 50,
+  "schema_ok": 50,
+  "route_acc": 1.0,
+  "task_acc": 1.0,
+  "by_route": {
+   "math": {
+    "n": 20,
+    "route_acc": 1.0,
+    "task_acc": 1.0
+   },
+   "code": {
+    "n": 15,
+    "route_acc": 1.0,
+    "task_acc": 1.0
+   },
+   "mixed": {
+    "n": 10,
+    "route_acc": 1.0,
+    "task_acc": 1.0
+   },
+   "fallback": {
+    "n": 5,
+    "route_acc": 1.0,
+    "task_acc": 1.0
+   }
+  }
+ },
+ "results": [
+  {
+   "query": "A book costs 12 yuan and a pen costs 3 yuan. How much do 4 books and 5 pens cost in total?",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "If 3x - 7 = 20, what is x?",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "What is the area of a triangle with base 10 and height 6?",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Find the sum of the first 20 even positive integers.",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "A bag has 3 red and 5 blue balls. What is the probability of drawing a red ball?",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Simplify (2x + 3)(x - 4).",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "What is the greatest common divisor of 48 and 18?",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "If a car travels 180 km in 2.5 hours, what is its speed?",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Compute 15% of 240.",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "How many diagonals does an octagon have?",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Solve the quadratic equation x^2 - 5x + 6 = 0.",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "What is the value of sin(30°) + cos(60°)?",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "The average of 4 numbers is 15; three of them are 10, 12, 18. What is the fourth?",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "小明有 5 个苹果，又买了 7 个，一共多少个？",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "求边长为 6 的正方形的面积。",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "一件商品原价 200 元，打八折后是多少元？",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "一个数的 3 倍加 4 等于 19，这个数是多少？",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Find the derivative of f(x) = x^3 + 2x.",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Compute the integral of 2x from 0 to 3.",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "A train leaves at 8:30 and arrives at 11:00. How long is the trip in minutes?",
+   "expected_route": "math",
+   "pred_route": "math",
+   "expected_tasks": [
+    "math"
+   ],
+   "pred_tasks": [
+    "math"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"math\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"solve the mathematical problem step by step and give the final answer\"}], \"verify\": \"answer\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "math",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "solve the mathematical problem step by step and give the final answer"
+     }
+    ],
+    "verify": "answer",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Write a Python function to check if a string is a palindrome.",
+   "expected_route": "code",
+   "pred_route": "code",
+   "expected_tasks": [
+    "code"
+   ],
+   "pred_tasks": [
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"code\", \"tasks\": [{\"expert\": \"code\", \"goal\": \"write and test the required Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "code",
+    "tasks": [
+     {
+      "expert": "code",
+      "goal": "write and test the required Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Implement binary search on a sorted list in Python.",
+   "expected_route": "code",
+   "pred_route": "code",
+   "expected_tasks": [
+    "code"
+   ],
+   "pred_tasks": [
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"code\", \"tasks\": [{\"expert\": \"code\", \"goal\": \"write and test the required Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "code",
+    "tasks": [
+     {
+      "expert": "code",
+      "goal": "write and test the required Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Write a Python function that returns the factorial of n using recursion.",
+   "expected_route": "code",
+   "pred_route": "code",
+   "expected_tasks": [
+    "code"
+   ],
+   "pred_tasks": [
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"code\", \"tasks\": [{\"expert\": \"code\", \"goal\": \"write and test the required Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "code",
+    "tasks": [
+     {
+      "expert": "code",
+      "goal": "write and test the required Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Write a Python function to count vowels in a string.",
+   "expected_route": "code",
+   "pred_route": "code",
+   "expected_tasks": [
+    "code"
+   ],
+   "pred_tasks": [
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"code\", \"tasks\": [{\"expert\": \"code\", \"goal\": \"write and test the required Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "code",
+    "tasks": [
+     {
+      "expert": "code",
+      "goal": "write and test the required Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "How do I reverse a list in place in Python?",
+   "expected_route": "code",
+   "pred_route": "code",
+   "expected_tasks": [
+    "code"
+   ],
+   "pred_tasks": [
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"code\", \"tasks\": [{\"expert\": \"code\", \"goal\": \"write and test the required Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "code",
+    "tasks": [
+     {
+      "expert": "code",
+      "goal": "write and test the required Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Write a Python function to find the maximum element in a list without using max().",
+   "expected_route": "code",
+   "pred_route": "code",
+   "expected_tasks": [
+    "code"
+   ],
+   "pred_tasks": [
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"code\", \"tasks\": [{\"expert\": \"code\", \"goal\": \"write and test the required Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "code",
+    "tasks": [
+     {
+      "expert": "code",
+      "goal": "write and test the required Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Implement a function that merges two sorted lists into one sorted list.",
+   "expected_route": "code",
+   "pred_route": "code",
+   "expected_tasks": [
+    "code"
+   ],
+   "pred_tasks": [
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"code\", \"tasks\": [{\"expert\": \"code\", \"goal\": \"write and test the required Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "code",
+    "tasks": [
+     {
+      "expert": "code",
+      "goal": "write and test the required Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Write Python code to read a text file and count the number of lines.",
+   "expected_route": "code",
+   "pred_route": "code",
+   "expected_tasks": [
+    "code"
+   ],
+   "pred_tasks": [
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"code\", \"tasks\": [{\"expert\": \"code\", \"goal\": \"write and test the required Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "code",
+    "tasks": [
+     {
+      "expert": "code",
+      "goal": "write and test the required Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Why does my Python code raise TypeError: 'NoneType' object is not subscriptable?",
+   "expected_route": "code",
+   "pred_route": "code",
+   "expected_tasks": [
+    "code"
+   ],
+   "pred_tasks": [
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"code\", \"tasks\": [{\"expert\": \"code\", \"goal\": \"write and test the required Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "code",
+    "tasks": [
+     {
+      "expert": "code",
+      "goal": "write and test the required Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Write a Python function to check whether a number is prime.",
+   "expected_route": "code",
+   "pred_route": "code",
+   "expected_tasks": [
+    "code"
+   ],
+   "pred_tasks": [
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"code\", \"tasks\": [{\"expert\": \"code\", \"goal\": \"write and test the required Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "code",
+    "tasks": [
+     {
+      "expert": "code",
+      "goal": "write and test the required Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Implement a stack class with push, pop, and peek methods in Python.",
+   "expected_route": "code",
+   "pred_route": "code",
+   "expected_tasks": [
+    "code"
+   ],
+   "pred_tasks": [
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"code\", \"tasks\": [{\"expert\": \"code\", \"goal\": \"write and test the required Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "code",
+    "tasks": [
+     {
+      "expert": "code",
+      "goal": "write and test the required Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "How do I remove duplicates from a list while preserving order in Python?",
+   "expected_route": "code",
+   "pred_route": "code",
+   "expected_tasks": [
+    "code"
+   ],
+   "pred_tasks": [
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"code\", \"tasks\": [{\"expert\": \"code\", \"goal\": \"write and test the required Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "code",
+    "tasks": [
+     {
+      "expert": "code",
+      "goal": "write and test the required Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Write a Python script that prints the first 10 Fibonacci numbers.",
+   "expected_route": "code",
+   "pred_route": "code",
+   "expected_tasks": [
+    "code"
+   ],
+   "pred_tasks": [
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"code\", \"tasks\": [{\"expert\": \"code\", \"goal\": \"write and test the required Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "code",
+    "tasks": [
+     {
+      "expert": "code",
+      "goal": "write and test the required Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Implement quicksort in Python.",
+   "expected_route": "code",
+   "pred_route": "code",
+   "expected_tasks": [
+    "code"
+   ],
+   "pred_tasks": [
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"code\", \"tasks\": [{\"expert\": \"code\", \"goal\": \"write and test the required Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "code",
+    "tasks": [
+     {
+      "expert": "code",
+      "goal": "write and test the required Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "请用 Python 写一个函数，把十进制整数转换成二进制字符串。",
+   "expected_route": "code",
+   "pred_route": "code",
+   "expected_tasks": [
+    "code"
+   ],
+   "pred_tasks": [
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"code\", \"tasks\": [{\"expert\": \"code\", \"goal\": \"write and test the required Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "code",
+    "tasks": [
+     {
+      "expert": "code",
+      "goal": "write and test the required Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Derive the formula for the sum of the first n odd numbers, then write Python code to verify it for n=10.",
+   "expected_route": "mixed",
+   "pred_route": "mixed",
+   "expected_tasks": [
+    "math",
+    "code"
+   ],
+   "pred_tasks": [
+    "math",
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"mixed\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"derive the formula or algorithm specification mathematically\"}, {\"expert\": \"code\", \"goal\": \"implement and verify the solution with Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "mixed",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "derive the formula or algorithm specification mathematically"
+     },
+     {
+      "expert": "code",
+      "goal": "implement and verify the solution with Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Use math to compute the probability of rolling a sum of 7 with two dice, then write Python code to simulate 10000 rolls and compare.",
+   "expected_route": "mixed",
+   "pred_route": "mixed",
+   "expected_tasks": [
+    "math",
+    "code"
+   ],
+   "pred_tasks": [
+    "math",
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"mixed\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"derive the formula or algorithm specification mathematically\"}, {\"expert\": \"code\", \"goal\": \"implement and verify the solution with Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "mixed",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "derive the formula or algorithm specification mathematically"
+     },
+     {
+      "expert": "code",
+      "goal": "implement and verify the solution with Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Find the formula for the nth term of the arithmetic sequence 3, 7, 11, ... and then implement a Python function to print the first n terms.",
+   "expected_route": "mixed",
+   "pred_route": "mixed",
+   "expected_tasks": [
+    "math",
+    "code"
+   ],
+   "pred_tasks": [
+    "math",
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"mixed\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"derive the formula or algorithm specification mathematically\"}, {\"expert\": \"code\", \"goal\": \"implement and verify the solution with Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "mixed",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "derive the formula or algorithm specification mathematically"
+     },
+     {
+      "expert": "code",
+      "goal": "implement and verify the solution with Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "先用数学推导梯形面积公式，再写一个 Python 函数计算上底 4、下底 6、高 5 的面积。",
+   "expected_route": "mixed",
+   "pred_route": "mixed",
+   "expected_tasks": [
+    "math",
+    "code"
+   ],
+   "pred_tasks": [
+    "math",
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"mixed\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"derive the formula or algorithm specification mathematically\"}, {\"expert\": \"code\", \"goal\": \"implement and verify the solution with Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "mixed",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "derive the formula or algorithm specification mathematically"
+     },
+     {
+      "expert": "code",
+      "goal": "implement and verify the solution with Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Use the Pythagorean theorem to find the hypotenuse for legs 3 and 4, then write Python code to compute it for arbitrary legs a and b.",
+   "expected_route": "mixed",
+   "pred_route": "mixed",
+   "expected_tasks": [
+    "math",
+    "code"
+   ],
+   "pred_tasks": [
+    "math",
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"mixed\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"derive the formula or algorithm specification mathematically\"}, {\"expert\": \"code\", \"goal\": \"implement and verify the solution with Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "mixed",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "derive the formula or algorithm specification mathematically"
+     },
+     {
+      "expert": "code",
+      "goal": "implement and verify the solution with Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Derive the number of subsets of a set with n elements, then write a Python function that lists all subsets for n<=4.",
+   "expected_route": "mixed",
+   "pred_route": "mixed",
+   "expected_tasks": [
+    "math",
+    "code"
+   ],
+   "pred_tasks": [
+    "math",
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"mixed\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"derive the formula or algorithm specification mathematically\"}, {\"expert\": \"code\", \"goal\": \"implement and verify the solution with Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "mixed",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "derive the formula or algorithm specification mathematically"
+     },
+     {
+      "expert": "code",
+      "goal": "implement and verify the solution with Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Compute the expected value of a fair six-sided die mathematically, then write Python code to estimate it by simulation.",
+   "expected_route": "mixed",
+   "pred_route": "mixed",
+   "expected_tasks": [
+    "math",
+    "code"
+   ],
+   "pred_tasks": [
+    "math",
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"mixed\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"derive the formula or algorithm specification mathematically\"}, {\"expert\": \"code\", \"goal\": \"implement and verify the solution with Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "mixed",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "derive the formula or algorithm specification mathematically"
+     },
+     {
+      "expert": "code",
+      "goal": "implement and verify the solution with Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Write a Python program that calculates compound interest; first derive the formula clearly.",
+   "expected_route": "mixed",
+   "pred_route": "mixed",
+   "expected_tasks": [
+    "math",
+    "code"
+   ],
+   "pred_tasks": [
+    "math",
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"mixed\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"derive the formula or algorithm specification mathematically\"}, {\"expert\": \"code\", \"goal\": \"implement and verify the solution with Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "mixed",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "derive the formula or algorithm specification mathematically"
+     },
+     {
+      "expert": "code",
+      "goal": "implement and verify the solution with Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Solve the system of equations 2x + y = 8, x - y = 1, then write Python code using NumPy to solve general 2x2 systems.",
+   "expected_route": "mixed",
+   "pred_route": "mixed",
+   "expected_tasks": [
+    "math",
+    "code"
+   ],
+   "pred_tasks": [
+    "math",
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"mixed\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"derive the formula or algorithm specification mathematically\"}, {\"expert\": \"code\", \"goal\": \"implement and verify the solution with Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "mixed",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "derive the formula or algorithm specification mathematically"
+     },
+     {
+      "expert": "code",
+      "goal": "implement and verify the solution with Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "先用数学方法算出 1 到 100 的和，再写 Python 程序验证结果。",
+   "expected_route": "mixed",
+   "pred_route": "mixed",
+   "expected_tasks": [
+    "math",
+    "code"
+   ],
+   "pred_tasks": [
+    "math",
+    "code"
+   ],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"mixed\", \"tasks\": [{\"expert\": \"math\", \"goal\": \"derive the formula or algorithm specification mathematically\"}, {\"expert\": \"code\", \"goal\": \"implement and verify the solution with Python code\"}], \"verify\": \"sandbox\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "mixed",
+    "tasks": [
+     {
+      "expert": "math",
+      "goal": "derive the formula or algorithm specification mathematically"
+     },
+     {
+      "expert": "code",
+      "goal": "implement and verify the solution with Python code"
+     }
+    ],
+    "verify": "sandbox",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "给我推荐一首好听的歌。",
+   "expected_route": "fallback",
+   "pred_route": "fallback",
+   "expected_tasks": [],
+   "pred_tasks": [],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"fallback\", \"tasks\": [], \"verify\": \"none\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "fallback",
+    "tasks": [],
+    "verify": "none",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "What is the tallest mountain in the world?",
+   "expected_route": "fallback",
+   "pred_route": "fallback",
+   "expected_tasks": [],
+   "pred_tasks": [],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"fallback\", \"tasks\": [], \"verify\": \"none\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "fallback",
+    "tasks": [],
+    "verify": "none",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "帮我写一句鼓励自己的话。",
+   "expected_route": "fallback",
+   "pred_route": "fallback",
+   "expected_tasks": [],
+   "pred_tasks": [],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"fallback\", \"tasks\": [], \"verify\": \"none\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "fallback",
+    "tasks": [],
+    "verify": "none",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Tell me a joke about programmers.",
+   "expected_route": "fallback",
+   "pred_route": "fallback",
+   "expected_tasks": [],
+   "pred_tasks": [],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"fallback\", \"tasks\": [], \"verify\": \"none\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "fallback",
+    "tasks": [],
+    "verify": "none",
+    "confidence": 0.98
+   }
+  },
+  {
+   "query": "Translate 'How are you?' into Chinese.",
+   "expected_route": "fallback",
+   "pred_route": "fallback",
+   "expected_tasks": [],
+   "pred_tasks": [],
+   "route_ok": true,
+   "tasks_ok": true,
+   "schema_ok": true,
+   "raw": "{\"route\": \"fallback\", \"tasks\": [], \"verify\": \"none\", \"confidence\": 0.98}",
+   "parsed": {
+    "route": "fallback",
+    "tasks": [],
+    "verify": "none",
+    "confidence": 0.98
+   }
+  }
+ ]
+}

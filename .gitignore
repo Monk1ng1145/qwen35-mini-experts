@@ -1,0 +1,12 @@
+# Model weights / large artifacts (kept locally, not committed)
+*.safetensors
+*.bin
+*.gguf
+**/final/
+**/checkpoint-*/
+**/adapter/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+*.part*
